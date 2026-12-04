@@ -1,0 +1,6 @@
+{
+  "name": "GIOLIVART — Architectural Interior Studio",
+  "description": "미니멀 건축 미학과 하이엔드 마감 디테일을 설계하는 인테리어 스튜디오 지오리바트 공식 홈페이지. 포트폴리오 및 맞춤형 견적 상담 예약.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
